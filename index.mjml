@@ -1,0 +1,117 @@
+<mjml>
+  <mj-head>
+
+    <!-- Preview text -->
+    <mj-preview>Your preview text goes here.</mj-preview>
+
+    <!-- Global styles -->
+    <mj-attributes>
+      <mj-all
+        font-family="Arial, Helvetica, sans-serif"
+        color="#000000"
+
+      />
+
+      <mj-section padding="0" />
+      <mj-column padding="0" />
+
+      <mj-text
+        font-size="16px"
+        line-height="24px"
+        padding="0"
+      />
+
+      <mj-image
+        padding="0"
+      />
+
+      <mj-button
+        text-transform="uppercase"
+        font-size="14px"
+        font-weight="700"
+        border-radius="10px"
+        inner-padding="14px 28px"
+        letter-spacing="1px"
+      />
+    </mj-attributes>
+
+  </mj-head>
+
+  <mj-body background-color="#F5F5F5">
+
+    <!-- Hero -->
+    <mj-section background-color="#FFEFDA">
+      <mj-column padding="0 30px">
+      <mj-image src="images/Dessert-delivery-logo.png" alt="sugarush logo" width="200px" />
+      <mj-image src="images/Before-it-Arrives.png" alt="Before it Arrives" width="200px" padding-bottom="30px" align="center"/>
+      <mj-text padding-bottom="30px">
+        Your gift is in the home stretch. While you refresh that tracking page for the fifth time today — no judgment — here’s how to reach us if you need anything. In a few days, we’ll check in to see how it went. We’d love to hear about that “thank you!” text with a lot of happy face emojis. But if something comes up before then, don’t wait. We’re here to help.
+      </mj-text>
+      <mj-button background-color="#E83A87"
+        color="#FFEFDA" href="#">
+        CONTACT US
+      </mj-button>
+      </mj-column>
+    </mj-section>
+
+    <!-- Content -->
+    <mj-section background-color="#FFEFDA"  padding="30px">
+      <mj-column background-color="#E83A87" border-radius="10px" padding="30px">
+      <mj-text color="#FFEFDA" align="center" font-size="40px"  font-weight="700" line-height="40px">
+        THE NEED-TO-KNOWS
+      </mj-text>
+      <mj-image src="images/Dessert-delivery.png" alt="sugarush delivery box at door step" padding="40px 0" border-radius="10px"/>
+      <mj-text   color="#FFEFDA" font-size="18px">
+        All of our treats are perishable and most ship with cold packs to keep them fresh. They’ll get storage and serving tips with their delivery — but if you want to give them a heads up, here’s what to pass along.
+      </mj-text>
+      <mj-button color="#FFEFDA" background-color="#000000" href="#">
+        storage and serving tips
+      </mj-button>
+      </mj-column>
+    </mj-section>
+
+    <!-- Footer -->
+    <mj-section background-color="#000000" padding="40px 20px 20px">
+      <mj-column>
+      <mj-text align="center" font-weight="700">
+        <a href="" style="color:#FFEFDA; text-decoration:none;">SHOP ONLINE</a>
+      </mj-text>
+      </mj-column>
+      <mj-column>
+      <mj-text align="center" font-weight="700">
+        <a href="" style="color:#FFEFDA; text-decoration:none;">FAQ</a>
+      </mj-text>
+      </mj-column>
+      <mj-column>
+      <mj-text align="center" font-weight="700">
+        <a href="" style="color:#FFEFDA; text-decoration:none;">LOCATIONS</a>
+      </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section background-color="#000000">
+        <mj-column>
+         <mj-social mode="horizontal" icon-size="30px" align="center">
+            <mj-social-element name="instagram"
+        href="#" background-color="#000000" padding="10px">   
+            </mj-social-element>
+            <mj-social-element name="facebook"
+        href="#" background-color="#000000" padding="10px">   
+            </mj-social-element>
+            <mj-social-element name="pinterest"
+        href="#" background-color="#000000" padding="10px">   
+            </mj-social-element>
+         </mj-social>
+         <mj-text color="#FFEFDA" font-size="12px" align="center" padding="20px">
+            © 2026 SugarRush, All Rights Reserved.
+123 Sweet Street
+New York, NY 10001
+         </mj-text>
+         <mj-text color="#FFEFDA" align="center" font-size="12px" padding-bottom="20px">
+            No longer want to receive these emails? <a href="#" style="color:#FFEFDA">Unsubscribe</a>
+         </mj-text>
+        </mj-column>
+    </mj-section>
+
+  </mj-body>
+</mjml>
+
